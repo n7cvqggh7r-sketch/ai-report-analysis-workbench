@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/
+exports/
+*.pdf
+*.csv
+docs/result*.md
+docs/resume.md
+docs/interview-experiment-log.md
